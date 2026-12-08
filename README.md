@@ -133,7 +133,7 @@ As an API endpoint: Yes. Save the open-cart list as an endpoint in Cotlet and ca
 
 #### For my repeat schools, can AI list parents tagged as buyers who should get the new-shoot emails in GotPhoto and fix the audience?
 
-Partly. GotPhoto sets who gets a job's emails in the job's Communication area. With Cotlet, your agent reads the parents tagged as buyers from the earlier shoot and lists who should be in the audience for the new one. It changes the audience only after you say yes. Nothing changes until you say yes.
+Yes. GotPhoto sets who gets a job's emails in the job's Communication area. With Cotlet, your agent reads the parents tagged as buyers from the earlier shoot and updates the audience of the new job to match. Nothing is changed until you say yes. After that it does the whole audience fix itself.
 
 Ask your agent: "For the new Lincoln Elementary job, list parents tagged as buyers from last year who should get the new-shoot emails and show me the audience fix first."
 
