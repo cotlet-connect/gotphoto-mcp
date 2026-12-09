@@ -125,7 +125,7 @@ These are real jobs GotPhoto users asked about. Cotlet lets ChatGPT, Claude or a
 
 #### Which GotPhoto jobs have the most open carts, and can AI check that cart reminders are on and show me the email text?
 
-Partly. GotPhoto sends automated abandoned-cart reminders on its own once they are switched on under Communication, Cart Reminders. With Cotlet, your agent reads your jobs in your signed-in account, ranks them by open carts, checks which have reminders on and shows you the email text. It only reads.
+Yes. GotPhoto sends automated abandoned-cart reminders on its own once they are switched on under Communication, Cart Reminders. With Cotlet, your agent reads your jobs in your signed-in account, ranks them by open carts, checks which have reminders on and shows you the email text. An automation can send you the list every morning. It only reads.
 
 Ask your agent: "Which GotPhoto jobs have the most open carts? Check that cart reminders are on for each and show me the reminder email text."
 
